@@ -51,7 +51,7 @@ public class FullTimeEmployee extends Employee {
         System.out.println("HRA Amount      : " + calculateHRA());
         System.out.println("Other Allowance : " + otherAllowance);
         System.out.println("Monthly Pay     : " + calculateMonthlyPay());
-
+//
     }
 
 }

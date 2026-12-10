@@ -2,7 +2,7 @@
 package com.employee.management;
 
 public class ContractEmployee extends Employee {
-
+//
     private double dailyRate;
     private int payableDays;
 
